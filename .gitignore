@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+env/
+
+# Node
+node_modules/
+frontend/build/
+.pnp
+.pnp.js
+
+# Environment & IDE
+.env
+.vscode/
+.idea/
+.DS_Store
